@@ -1,0 +1,138 @@
+{
+  "metrics": {
+    "r2": 0.9537,
+    "mae_eur": 24501.0,
+    "rmse_eur": 37171.0,
+    "mape_pct": 11.05
+  },
+  "feature_importance": [
+    {
+      "feature": "surface_m2",
+      "importance": 0.43688585516817946
+    },
+    {
+      "feature": "ville_Paris",
+      "importance": 0.4073340649374286
+    },
+    {
+      "feature": "distance_centre_km",
+      "importance": 0.09879641458714458
+    },
+    {
+      "feature": "annee_construction",
+      "importance": 0.016022832972064263
+    },
+    {
+      "feature": "ville_Lyon",
+      "importance": 0.015170623037703324
+    },
+    {
+      "feature": "ville_Bordeaux",
+      "importance": 0.00920595158916125
+    },
+    {
+      "feature": "etage",
+      "importance": 0.0049854767553931265
+    },
+    {
+      "feature": "ascenseur",
+      "importance": 0.0026533729424111
+    },
+    {
+      "feature": "ville_Nantes",
+      "importance": 0.0013807836755686425
+    },
+    {
+      "feature": "parking",
+      "importance": 0.0012249139808855468
+    },
+    {
+      "feature": "classe_energie_B",
+      "importance": 0.0009308534786836949
+    },
+    {
+      "feature": "classe_energie_G",
+      "importance": 0.0008587799674109101
+    },
+    {
+      "feature": "balcon_terrasse",
+      "importance": 0.0007220072936255133
+    },
+    {
+      "feature": "nb_chambres",
+      "importance": 0.0007208619811165435
+    },
+    {
+      "feature": "nb_pieces",
+      "importance": 0.0005667529662225704
+    },
+    {
+      "feature": "classe_energie_D",
+      "importance": 0.0005289633142188048
+    },
+    {
+      "feature": "classe_energie_C",
+      "importance": 0.0004938533193047553
+    },
+    {
+      "feature": "ville_Lille",
+      "importance": 0.00035891445542833757
+    },
+    {
+      "feature": "classe_energie_F",
+      "importance": 0.00034774308182917936
+    },
+    {
+      "feature": "classe_energie_E",
+      "importance": 0.00029437318597178534
+    },
+    {
+      "feature": "ville_Marseille",
+      "importance": 0.00017462987737455328
+    },
+    {
+      "feature": "ville_Toulouse",
+      "importance": 0.00014620785517264055
+    },
+    {
+      "feature": "classe_energie_A",
+      "importance": 0.00010278147569017324
+    },
+    {
+      "feature": "ville_Strasbourg",
+      "importance": 9.298810201085876e-05
+    }
+  ],
+  "prix_m2_moyen_par_ville": {
+    "Bordeaux": 3716.0,
+    "Lille": 2589.0,
+    "Lyon": 4008.0,
+    "Marseille": 2637.0,
+    "Nantes": 3208.0,
+    "Paris": 8147.0,
+    "Strasbourg": 2753.0,
+    "Toulouse": 2944.0
+  },
+  "villes_disponibles": [
+    "Bordeaux",
+    "Lille",
+    "Lyon",
+    "Marseille",
+    "Nantes",
+    "Paris",
+    "Strasbourg",
+    "Toulouse"
+  ],
+  "classes_energie": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+  ],
+  "n_samples_train": 3200,
+  "n_samples_test": 800,
+  "model_type": "RandomForestRegressor"
+}
